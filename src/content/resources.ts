@@ -45,7 +45,7 @@ export const RESOURCE_RECORDS: ResourceRecord[] = [
     intendedAudience: "Parents and adult learners",
     authorName: "Tajweed Scholars",
     publishedDate: "2026-08-02",
-    updatedDate: "2026-08-02",
+    updatedDate: "2026-11-23",
     draft: false,
     relatedProgramRoutes: ["/kids-quran-classes", "/adult-quran-classes", "/tajweed-course", "/hifz-program"],
     introduction: "The three free trial classes are designed to help a learner experience private, live Quran teaching before making an enrollment decision. All three trials are free, and no payment details are required.",
@@ -53,6 +53,15 @@ export const RESOURCE_RECORDS: ResourceRecord[] = [
       {
         heading: "Before the first trial",
         paragraphs: ["After a trial request is sent, the admissions team normally responds within one business day. Admissions confirms the learner’s goals, suitable timing, and teacher matching before the trial schedule is finalized."],
+        links: [{ label: "Book 3 Free Trial Classes", route: "/free-trial" }],
+      },
+      {
+        heading: "Before your first trial: a quick checklist",
+        paragraphs: [
+          "A little preparation makes the first class smoother, but nothing on this list is a test, and nothing is required except a device and a quiet corner. Run through it the evening before Trial 1.",
+          "1. A device that can join a Zoom video call. A laptop or tablet is best, because the lesson page is larger and easier to follow, but a phone works too. 2. A stable internet connection; ordinary home broadband is enough. 3. A quiet corner where the teacher can hear every letter clearly. Headphones with a microphone help in a busy household. 4. A pencil and paper nearby, in case your child wants to note something down. 5. Tell your child what will happen: the teacher will listen to them read, help them with a few letters or lines, and there is nothing to pass or fail.",
+          "If your child already has a Qaida or a copy of the Quran, keep it nearby. If not, there is nothing to buy. Your teacher will guide you through everything in class.",
+        ],
         links: [{ label: "Book 3 Free Trial Classes", route: "/free-trial" }],
       },
       {
@@ -74,7 +83,24 @@ export const RESOURCE_RECORDS: ResourceRecord[] = [
           { label: "Explore all Quran programs", route: "/programs" },
           { label: "Kids Quran Classes", route: "/kids-quran-classes" },
           { label: "Adult Quran Classes", route: "/adult-quran-classes" },
+          { label: "Why families choose Tajweed Scholars", route: "/why-choose-us" },
         ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Q: Do I need to pay anything, or share payment details, to book the trial classes?",
+          "A: No. All three trial classes are free, and no payment details are required to book them. Pricing is discussed separately with the admissions team after the trials, and only if you decide to continue.",
+          "Q: What technology do we need for the trial classes?",
+          "A: A device that can join a Zoom video call, a stable internet connection, and a quiet corner. A laptop or tablet works best because the lesson page is larger, but a phone works too. There is nothing to buy, and your teacher will guide you through everything in class.",
+          "Q: Can I sit with my child during the trial classes?",
+          "A: Yes, and for younger children we encourage it. Sitting nearby is the clearest way to see how the teacher works: how they listen, correct, and keep your child comfortable. You are welcome to stay for all three trials.",
+          "Q: My child is shy, or cannot read a single Arabic letter. Is the trial still useful?",
+          "A: Yes. The first trial includes a placement assessment, and a starting point of zero is useful information, not a problem. The teacher meets your child exactly where they are, and there is nothing to prepare beforehand. Shy children usually settle once they realise the class is one-to-one, with no audience and nothing to pass or fail.",
+          "Q: What if we need to miss one of the trial classes?",
+          "A: Life happens. Message the admissions team and they will help you reschedule the missed trial, so your child still gets all three classes before any decision is made.",
+        ],
+        links: [{ label: "Book 3 Free Trial Classes", route: "/free-trial" }, { label: "Contact our admissions team", route: "/contact" }],
       },
     ],
   },
@@ -274,7 +300,7 @@ export const RESOURCE_RECORDS: ResourceRecord[] = [
     intendedAudience: "Adult beginners",
     authorName: "Tajweed Scholars Editorial Team",
     publishedDate: "2026-10-17",
-    updatedDate: "2026-10-17",
+    updatedDate: "2026-12-07",
     draft: false,
     relatedProgramRoutes: ["/adult-quran-classes"],
     introduction: "Many adults want to learn the Quran but feel they have left it too late. The truth is simpler: adults begin all the time, and they often learn well, because a private teacher can shape each lesson around your pace and your life. This guide explains what the first weeks look like, how the free trial placement works for adults, and how to fit 30-minute classes around work and family.",
@@ -296,6 +322,7 @@ export const RESOURCE_RECORDS: ResourceRecord[] = [
           "There is no memorisation pressure in these early weeks. The goal is recognition and correct pronunciation, built slowly and checked constantly. Your teacher will not move on until each step is firm, and because the class is private, there is no need to pretend you understood something you did not. Saying 'can we go over that again' is not a failure. It is how the learning works.",
           "Within these foundations, correct pronunciation is built in from the very first lesson. Your teacher will show you where each sound comes from and correct you gently until it sits naturally. Later, these same corrections become the formal rules of Tajweed, but at the start they are simply part of learning to read properly.",
         ],
+        links: [{ label: "Learn about the Tajweed Course", route: "/tajweed-course" }],
       },
       {
         heading: "Private lessons remove the hardest part: embarrassment",
@@ -334,6 +361,15 @@ export const RESOURCE_RECORDS: ResourceRecord[] = [
         ],
       },
       {
+        heading: "A 4-question check before your first class",
+        paragraphs: [
+          "You do not need to prepare anything for your first class — the placement assessment in Trial 1 does the finding-out for you. But if you are wondering where you might start, these four honest questions give you a useful sense of it. There are no wrong answers here; every answer simply points to a different starting point.",
+          "1. Can you name most of the Arabic letters when you see them on their own? 2. Can you read a letter with a short vowel — for example, ba with a fatha — without guessing? 3. Do you know short surahs such as Al-Fatihah by heart, but find you cannot read them from the page? 4. Do you avoid reading aloud because you are unsure how a letter should sound?",
+          "If the first two answers are no, you will most likely begin with the alphabet, exactly as this guide describes. If you know the letters but the vowels are shaky, your teacher will start you at joining and reading. And if you already know surahs by heart but cannot read them from the page, your teacher will use what you know as the bridge into reading — familiar words you already own are a good place to start reading from. Whatever the answers, bring them to your first trial class: they tell your teacher where to begin, and the placement assessment confirms it in the lesson itself.",
+        ],
+        links: [{ label: "Book 3 Free Trial Classes", route: "/free-trial" }],
+      },
+      {
         heading: "Frequently asked questions",
         paragraphs: [
           "Q: Am I too old to start learning the Quran?",
@@ -346,7 +382,14 @@ export const RESOURCE_RECORDS: ResourceRecord[] = [
           "A: No. Your teacher will guide you through everything in class. Later on, having your own copy of the Quran to read from is helpful, and your teacher will advise when the time is right.",
           "Q: What happens if I need to miss a class?",
           "A: Life happens. Message the admissions team and they will help you reschedule. Keeping a consistent rhythm matters, and the team will work with you to protect it.",
+          "Q: I work full-time. Can I really keep up with two or three classes a week?",
+          "A: Yes, and this is the normal pattern for adult learners. Classes are 30 minutes, live on Zoom, and most adults take two or three a week — though one a week is a respectable start. Choose a regular slot and protect it like any appointment; between classes, ten minutes of daily revision does more than one long weekend session. If a week gets busy, message the admissions team and they will help you reschedule, so a missed class does not break your rhythm.",
+          "Q: Can I start by learning the surahs I recite in prayer?",
+          "A: Yes. Tell your teacher in your first trial class that this is your goal, and your lessons will be shaped around it. Many adults begin with the short surahs they already know by heart, because familiar words are the easiest bridge into reading from the page. As your reading steadies, your teacher moves you into wider Quran reading, with Tajweed taught as it appears in the text.",
+          "Q: Will I learn Tajweed as a beginner, or only much later?",
+          "A: From the very first lesson. Correct pronunciation is built into the alphabet stage: your teacher shows you where each sound comes from and corrects you gently until it sits naturally. Those same corrections become the formal rules of Tajweed as you progress. Once your reading is steady, you can also move into the dedicated Tajweed Course, where the rules are studied in full.",
         ],
+        links: [{ label: "Learn about the Tajweed Course", route: "/tajweed-course" }, { label: "Book 3 Free Trial Classes", route: "/free-trial" }],
       },
     ],
   },
@@ -358,9 +401,9 @@ export const RESOURCE_RECORDS: ResourceRecord[] = [
     intendedAudience: "Prospective learners and parents",
     authorName: "Tajweed Scholars Editorial Team",
     publishedDate: "2026-10-17",
-    updatedDate: "2026-10-17",
+    updatedDate: "2026-12-21",
     draft: false,
-    relatedProgramRoutes: ["/why-choose-us"],
+    relatedProgramRoutes: ["/why-choose-us", "/tajweed-course", "/free-trial"],
     introduction: "When you choose a Quran teacher, you are trusting someone with the accuracy of your recitation or your child's. Two words appear again and again in this decision: Sanad and Ijazah. This guide explains both in plain English, describes what 'verified' should mean in practice, and lists the questions worth asking any academy before you enroll.",
     sections: [
       {
@@ -422,6 +465,18 @@ export const RESOURCE_RECORDS: ResourceRecord[] = [
         ],
       },
       {
+        heading: "A five-minute credential check for parents",
+        paragraphs: [
+          "You do not need to judge a whole chain of transmission yourself. A short, calm check is enough: ask what the Ijazah covers, who granted it, whether the Sanad is named rather than described in general words, and how the academy checked both recitation and teaching before assigning the teacher.",
+          "Use this simple checklist before you enrol: 1) Scope — does the authorization cover recitation from the Mushaf, recitation from memory, a particular riwayah (mode of recitation), or a defined text? 2) Granting teacher — can the academy name the teacher who heard the recitation and gave permission? 3) Chain — is there a named Sanad behind the permission? 4) Teaching check — was a lesson observed, not only a certificate reviewed? 5) Fit — in the trial classes, does the teacher correct clearly, patiently, and in a way your child or you can follow?",
+          "If an answer is private or cannot be shared in full, the academy should still be able to explain its verification process in plain language. What matters is not collecting paperwork for its own sake. It is seeing a clear line from the teacher's training, to the academy's check, to the correction your family hears in class.",
+        ],
+        links: [
+          { label: "Explore the Tajweed Course", route: "/tajweed-course" },
+          { label: "Book 3 Free Trial Classes", route: "/free-trial" },
+        ],
+      },
+      {
         heading: "Frequently asked questions",
         paragraphs: [
           "Q: Does every Quran teacher need an Ijazah?",
@@ -434,6 +489,12 @@ export const RESOURCE_RECORDS: ResourceRecord[] = [
           "A: Yes, and you should feel free to. Contact the admissions team with any questions about your teacher's training. A serious academy welcomes the question.",
           "Q: Does holding an Ijazah guarantee a great teacher?",
           "A: It guarantees tested recitation, which is essential, but teaching is also a skill. Patience, clarity, punctuality, and the ability to explain simply all matter. That is why verification should include observing a demo lesson, not just checking a certificate.",
+          "Q: What does riwayah mean on an Ijazah?",
+          "A: A riwayah is a transmitted mode of reciting the Quran. If an Ijazah names one, it tells you the scope of what was heard and authorized. You do not need to master the terminology; simply ask the academy to explain, in plain words, what the teacher was authorized to teach.",
+          "Q: Is an Ijazah for memorization different from one for reading?",
+          "A: It can be. One authorization may concern reciting accurately from the Mushaf, another reciting from memory, and another a particular text or mode of recitation. That is why the scope matters: ask what was recited, to whom, and what permission was granted.",
+          "Q: What should I listen for during the trial classes?",
+          "A: Listen for clear recitation, specific correction, and patience. A strong teacher does not only say that a sound is wrong; they show where the sound comes from, let the student try again, and check that the correction has settled before moving on.",
         ],
       },
     ],
