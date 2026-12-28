@@ -274,6 +274,47 @@ export const COUNTRY_PAGES: Record<string, CountryPageData> = {
       ["How do we start?", "Book three free trial classes through our trial form or WhatsApp. Admissions will confirm placement, timing, and teacher matching — usually within one business day."],
     ],
   },
+  "/online-quran-classes-in-houston": {
+    path: "/online-quran-classes-in-houston",
+    countryName: "Houston",
+    title: "Online Quran Classes in Houston",
+    metaDescription:
+      "Live, private 1-to-1 online Quran classes for kids and adults across Houston. Central Time after-school scheduling, verified teachers, and 3 free trial classes.",
+    intro: [
+      "Tajweed Scholars offers live, private one-to-one Quran classes for children and adults across Houston. Every class is taught live over Zoom by a teacher with verified Sanad/Ijazah credentials — never a recorded lesson, never a group class.",
+      "Houston is spread out, and a good class can easily mean a long freeway drive each way at the busiest hour of the day. Our families learn from home instead: scheduling follows Central Time, and every new learner begins with three free trial classes before any payment is discussed.",
+    ],
+    timezoneLine: "Classes are scheduled in Central Time (CST/CDT) — your slot stays at the same Houston time when the clocks change in March and November.",
+    timingRows: [
+      { slot: "After school", detail: "Typically 4 PM – 7 PM Central Time — the most popular option for school-age children, after a snack and before homework." },
+      { slot: "Evenings", detail: "Typically 7 PM – 9 PM Central Time — teenagers, college students, and working adults after dinner." },
+      { slot: "Weekends", detail: "Saturday and Sunday slots, including dedicated Weekend 1-Day and 2-Day plans." },
+    ],
+    timingNote:
+      "These are typical scheduling windows. Your exact class times are confirmed by our admissions team based on teacher availability — request your free trial and we will propose slots that fit your routine.",
+    cities: ["Katy", "Sugar Land", "Cypress", "Pearland", "The Woodlands", "Spring", "Missouri City", "Humble", "Pasadena", "Clear Lake"],
+    pricingTeaser: "Plans from $29/month",
+    pricingCurrencyNote: "Billed in USD. Payment through Remitly, TapTap Send, or bank transfer.",
+    faqs: [
+      ["What times are Quran classes available in Houston?", "Most Houston families choose after-school slots, typically between 4 PM and 7 PM Central Time, with 7 PM – 9 PM evenings for teenagers and working adults. Weekend and limited morning slots are also available. Exact times are confirmed by admissions based on teacher availability."],
+      ["What happens to our class time when the clocks change?", "Your class stays at the same Houston time. Classes are anchored to Central Time, so when daylight saving starts in March or ends in November, admissions adjusts the schedule on our side — a 5 PM class in Houston remains a 5 PM class."],
+      ["How do the three free trial classes work?", "Every new learner receives three free trial classes with no payment details required. Trial 1 includes a placement assessment and a real mini-lesson, Trial 2 is a full learning experience, and Trial 3 ends with a progress recap and an enrollment recommendation."],
+      ["Are the teachers qualified?", "Every Tajweed Scholars teacher holds verified Sanad/Ijazah credentials, checked before they are assigned to any student. The academy is led by a founder with a complete verified Sanad."],
+      ["What ages do you teach?", "Our Kids Quran Classes serve ages 4–15, and we run a separate private pathway for adult learners. Teenagers are placed according to level, not just age."],
+      ["Do you cover the Houston suburbs as well as the city?", "Yes — because classes are live online, families in Katy, Sugar Land, Cypress, Pearland, The Woodlands, Spring, Missouri City, Humble, Pasadena, and Clear Lake learn from home on the same Central Time schedule, with no freeway drive and no waiting room."],
+      ["Can my daughter learn with a female teacher?", "Yes — female teachers are available on request for girls and adult women. Mention your preference when you book your free trial classes and admissions will match accordingly, subject to availability."],
+      ["My child already attends weekend madrasah — can online classes fit around it?", "Yes. Many Houston families keep weekend madrasah for community and use weekday one-to-one classes for the focused Tajweed correction a group class cannot give — the teacher hears your child recite and corrects pronunciation live in every class."],
+      ["What is the learning path — where does my child start?", "It depends on placement, not age alone. A complete beginner starts with Noorani Qaida, then moves to fluent reading (Nazra), then Tajweed, and then Hifz for those who choose memorization. Trial 1 includes a placement assessment, so your child starts exactly where they are — including from zero."],
+      ["I am an adult who never learned to read Arabic — is it too late?", "No. Adult learners start privately at the letters, with no group to keep up with and no embarrassment. Many adults begin with the surahs they recite in prayer and build from there, in evening slots after work."],
+      ["How much do online Quran classes cost in Houston?", "Plans start from $29/month for one class per week, up to five days per week plus weekend options. Billing is in USD and admissions confirms your plan after the trial classes."],
+      ["How do we pay from Houston?", "We accept Remitly, TapTap Send, and direct bank transfer. Payment details are shared only through official Tajweed Scholars channels — card payments are never collected on this website."],
+      ["What if we need to reschedule a class?", "Classes can be rescheduled with at least 24 hours notice for students under 18 (4 hours for adults) through our official WhatsApp channel — never through a teacher's personal number. Rescheduled classes carry no penalty."],
+      ["Can we pause classes for Ramadan, Eid, or exams?", "Yes — talk to the admissions team in advance and they will help you plan a pause and a restart date, so your child's place and progress are not lost when family life gets busy."],
+      ["Is it safe for my child to learn online?", "Safeguarding is a first-class standard here: teachers never contact students through personal numbers or social media, a parent is always the point of contact, and every teacher is vetted before teaching a child. Read our Child Safeguarding Policy for the full detail."],
+      ["Do you offer weekend-only classes?", "Yes — Weekend 1-Day and Weekend 2-Day plans are designed for families who prefer Saturday and Sunday learning."],
+      ["How do we start?", "Book three free trial classes through our trial form or WhatsApp. Admissions will confirm placement, timing, and teacher matching — usually within one business day."],
+    ],
+  },
 };
 
 export const countryPageForPath = (path: string): CountryPageData | undefined => COUNTRY_PAGES[path];
