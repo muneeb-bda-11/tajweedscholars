@@ -40,6 +40,7 @@ export const PAGE_METADATA: Record<string, PageMetadata> = {
   "/online-quran-classes-in-london": { title: "Online Quran Classes in London | Tajweed Scholars", description: "Live, private 1-to-1 online Quran classes for kids and adults across London. After-school GMT/BST scheduling, verified teachers, and 3 free trial classes." },
   "/online-quran-classes-in-birmingham": { title: "Online Quran Classes in Birmingham | Tajweed Scholars", description: "Live, private 1-to-1 online Quran classes for kids and adults across Birmingham. After-school GMT/BST scheduling, verified teachers, and 3 free trial classes." },
   "/online-quran-classes-in-new-york": { title: "Online Quran Classes in New York | Tajweed Scholars", description: "Live, private 1-to-1 online Quran classes for kids and adults across New York. Eastern Time after-school scheduling, verified teachers, and 3 free trial classes." },
+  "/online-quran-classes-in-houston": { title: "Online Quran Classes in Houston | Tajweed Scholars", description: "Live, private 1-to-1 online Quran classes for kids and adults across Houston. Central Time after-school scheduling, verified teachers, and 3 free trial classes." },
   ...Object.fromEntries(PUBLISHED_RESOURCES.map((resource) => [resourceRoute(resource), { title: `${resource.title} | Tajweed Scholars`, description: resource.metaDescription }])),
 };
 
